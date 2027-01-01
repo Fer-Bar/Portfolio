@@ -1,0 +1,15 @@
+{
+  "name": "tu-negocio-en-el-mapa",
+  "private": true,
+  "type": "module",
+  "description": "Fuentes de la guía publicada en /negocios/: páginas, ilustraciones y capturas.",
+  "scripts": {
+    "build": "node build.mjs",
+    "images": "node images.mjs"
+  },
+  "devDependencies": {
+    "@fontsource/roboto": "^5.2.5",
+    "playwright": "^1.58.0",
+    "sharp": "^0.34.3"
+  }
+}

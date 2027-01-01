@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><link rel="stylesheet" href="kit.css">
+<style>
+  .row-d { display: grid; grid-template-columns: 1fr 44px 1fr; gap: 10px; align-items: center; }
+  .row-d .from, .row-d .to { padding: 14px 16px; border-radius: 16px; font-size: 18px; line-height: 1.3; }
+  .row-d .from { background: #fff; border: 2px solid #e7e1d6; font-weight: 700; color: #1d2433; }
+  .row-d .from small, .row-d .to small { display: block; margin-top: 4px; font-weight: 400; font-size: 15px; color: #5b6475; }
+  .row-d .to { background: #1d2433; color: #fff; font-weight: 700; }
+  .row-d .to small { color: #c9cfdb; }
+  .row-d .arrow { color: #c2461f; }
+  .head-d { display: grid; grid-template-columns: 1fr 44px 1fr; gap: 10px; margin-bottom: 4px; color: #5b6475; font: 700 14px Roboto; letter-spacing: .06em; text-transform: uppercase; }
+  .head-n { color: #5b6475; font: 700 14px/1.3 Roboto; letter-spacing: .05em; text-transform: uppercase; }
+  .head-n b { color: #c2461f; }
+  .pair-d { display: grid; gap: 4px; }
+  .pair-d .from, .pair-d .to { padding: 12px 14px; border-radius: 14px; font-size: 18px; line-height: 1.25; font-weight: 700; }
+  .pair-d .from { background: #fff; border: 2px solid #e7e1d6; color: #1d2433; }
+  .pair-d .to { background: #1d2433; color: #fff; }
+  .pair-d small { display: block; margin-top: 3px; font-weight: 400; font-size: 15px; color: #5b6475; }
+  .pair-d .to small { color: #c9cfdb; }
+  .pair-d .arrow { display: grid; place-items: center; color: #c2461f; height: 26px; }
+</style></head>
+<body>
+
+<section class="shot" id="ia-chat"><div class="phone"><div class="screen">
+  <div class="status"><span>9:41</span><span class="icons"><i></i><i></i></span></div>
+  <div class="ai-top"><i></i>Asistente de IA</div>
+  <div class="ai-chat">
+    <div class="ai-q">Estoy en Sucre, cerca de la Plaza 25 de Mayo. ¿Dónde puedo comer hamburguesas esta noche? Algo con delivery.</div>
+    <div class="ai-a">
+      <p>Estas son tres opciones con buenas opiniones:</p>
+      <ol>
+        <li class="mine"><b>Tu negocio</b>: hamburguesas grandes y picaditos. Atiende de miércoles a domingo hasta las 23:00 y hace delivery por WhatsApp. Las reseñas destacan la hamburguesa doble.</li>
+        <li><b>Negocio B</b>: cerca de la plaza, con mesas afuera. Cierra a las 22:00.</li>
+        <li><b>Negocio C</b>: precios bajos, pero varias reseñas dicen que tarda.</li>
+      </ol>
+      <p>¿Quieres el camino a alguno?</p>
+      <div class="src"><span>Google Maps</span><span>Tripadvisor</span><span>Sitio web del negocio</span><span>Reseñas</span></div>
+    </div>
+  </div>
+  <div class="wa-input" style="background:#fff;border-top:1px solid #eee;padding-top:10px"><div style="background:#f0f0f3">Pregunta lo que quieras</div><span style="background:#1d2433"></span></div>
+</div></div><span class="badge">Ilustración</span></section>
+
+<section class="shot" id="ia-fuentes"><div class="card-narrow flow" style="gap:16px">
+  <p class="head-n">Dónde te registras y quién lo usa para recomendar</p>
+  <div class="pair-d"><span class="from">Perfil de Negocio de Google<small>Google Maps y la Búsqueda</small></span><span class="arrow"><i data-i="down" data-s="30"></i></span><span class="to">Gemini y el Modo IA de Google<small>Usan los datos de Google Maps</small></span></div>
+  <div class="pair-d"><span class="from">Bing Lugares para empresas<small>Bing y Bing Maps</small></span><span class="arrow"><i data-i="down" data-s="30"></i></span><span class="to">Copilot de Microsoft<small>Y otros asistentes que buscan con Bing</small></span></div>
+  <div class="pair-d"><span class="from">Apple Business<small>Mapas de Apple</small></span><span class="arrow"><i data-i="down" data-s="30"></i></span><span class="to">Siri y los iPhone<small>Muchos turistas usan iPhone</small></span></div>
+  <div class="pair-d"><span class="from">Tu página, Tripadvisor, Facebook, guías y noticias<small>Lo que se publica sobre ti</small></span><span class="arrow"><i data-i="down" data-s="30"></i></span><span class="to">ChatGPT, Perplexity y los demás<small>Leen la web para responder</small></span></div>
+</div><span class="badge">Ilustración</span></section>
+
+<script src="kit.js"></script>
+</body></html>

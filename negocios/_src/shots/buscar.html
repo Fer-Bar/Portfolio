@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><link rel="stylesheet" href="kit.css">
+<style>
+  .place { display: grid; grid-template-columns: 1fr 86px; gap: 12px; padding: 14px 0; border-bottom: 1px solid #eee; }
+  .place b { display: block; font-size: 17px; font-weight: 500; color: #1a0dab; }
+  .place small { display: block; color: #4d5156; font-size: 14px; line-height: 1.45; }
+  .place .open { color: #188038; }
+  .thumb { width: 86px; height: 86px; border-radius: 10px; background: #f1ece3; display: grid; place-items: center; color: #b9a58f; }
+  .thumb.empty { background: #f1f3f4; color: #bdc1c6; }
+  .faded { opacity: .55; }
+  .me { margin: 0 -10px; padding: 12px 10px; border-radius: 12px; outline: 3px solid #e8590c; }
+  .factor { display: grid; grid-template-columns: 60px 1fr; gap: 14px; align-items: start; padding: 16px; border-radius: 18px; background: #fff; border: 2px solid #e7e1d6; }
+  .factor .big { display: grid; place-items: center; width: 60px; height: 60px; border-radius: 18px; background: #fdeee6; color: #c2461f; }
+  .factor h4 { font-size: 22px; margin-bottom: 4px; color: #1d2433; }
+  .factor p { font-size: 17px; color: #3b4456; line-height: 1.4; }
+  .factor p + p { margin-top: 6px; color: #17683f; font-weight: 500; }
+</style></head>
+<body>
+
+<section class="shot" id="sg-resultados"><div class="phone"><div class="screen">
+  <div class="status"><span>9:41</span><span class="icons"><i></i><i></i></span></div>
+  <div style="padding:2px 14px 0"><span class="g-logo" style="font-size:26px;justify-content:center;display:flex"><b>G</b><b>o</b><b>o</b><b>g</b><b>l</b><b>e</b></span></div>
+  <div class="search"><i data-i="search"></i>hamburguesas sucre</div>
+  <div style="display:flex;gap:18px;padding:0 20px 8px;font-size:14px;color:#5f6368;border-bottom:1px solid #eee"><span style="color:#1f1f1f;font-weight:500;border-bottom:3px solid #1f1f1f;padding-bottom:6px">Todo</span><span>Maps</span><span>Imágenes</span><span>Noticias</span></div>
+  <div class="g-body" style="padding:12px 20px 0">
+    <p style="font-size:19px;margin-bottom:8px">Lugares</p>
+    <div class="map" data-map="5" style="height:150px;margin:0 0 4px;border-radius:12px">
+      <span class="pin" style="left:30%;top:60%"></span><span class="pin" style="left:55%;top:48%"></span><span class="pin" style="left:76%;top:76%"></span>
+    </div>
+    <div class="place"><span><b>Negocio 1</b><small>4,5 <span data-stars="4.5" data-s="13"></span> (86) · Hamburguesas</small><small><span class="open">Abierto</span> · Cierra a las 23:00</small><small>“Buenas porciones y rápido”</small></span><span class="thumb"><i data-i="food" data-s="34"></i></span></div>
+    <div class="place me"><span><b>Tu negocio</b><small>4,8 <span data-stars="5" data-s="13"></span> (23) · Restaurante de hamburguesas</small><small><span class="open">Abierto</span> · Cierra a las 23:00 · Delivery</small><small>“La doble es enorme”</small></span><span class="thumb"><i data-i="camera" data-s="34"></i></span></div>
+    <div class="place faded" style="border:0"><span><b>Negocio 3</b><small>Sin reseñas · Restaurante</small><small>Horario no disponible</small></span><span class="thumb empty"><i data-i="store" data-s="34"></i></span></div>
+  </div>
+  <span class="note-arrow" style="right:22px;top:598px">Con fotos, horario y reseñas</span>
+</div></div><span class="badge">Ilustración</span></section>
+
+<section class="shot" id="sg-factores"><div class="card-narrow flow">
+  <div class="factor"><span class="big"><i data-i="search" data-s="34"></i></span><div><h4>1. Relevancia</h4><p>¿Tu perfil dice claramente lo que la persona está buscando?</p><p>Categoría exacta, descripción, menú y productos.</p></div></div>
+  <div class="factor"><span class="big"><i data-i="pin" data-s="34"></i></span><div><h4>2. Distancia</h4><p>¿Qué tan cerca estás de quien busca, o del lugar que nombró?</p><p>Dirección y marcador correctos en el mapa.</p></div></div>
+  <div class="factor"><span class="big"><i data-i="star" data-s="34"></i></span><div><h4>3. Importancia</h4><p>¿Cuánto se conoce tu negocio, en Google y fuera de Google?</p><p>Reseñas, respuestas, fotos, y páginas que te mencionan.</p></div></div>
+</div><span class="badge">Ilustración</span></section>
+
+<script src="kit.js"></script>
+</body></html>

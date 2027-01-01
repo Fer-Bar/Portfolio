@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><link rel="stylesheet" href="kit.css">
+<style>
+  .hero-art { position: relative; width: 760px; height: 400px; overflow: hidden; border-radius: 24px; background: linear-gradient(#cfe7f7, #f6efe3 70%); }
+  .hero-art svg.city { position: absolute; left: 0; bottom: 0; width: 760px; height: 260px; }
+  .mini { position: absolute; right: 70px; top: 36px; width: 196px; padding: 7px; border-radius: 28px; background: #1c1c1f; box-shadow: 0 20px 40px rgb(40 20 0 / .35); transform: rotate(6deg); }
+  .mini .scr { position: relative; height: 330px; overflow: hidden; border-radius: 22px; background: #eef0f2; }
+  .mini .scr > svg { position: absolute; inset: 0; }
+  .mini .card { position: absolute; left: 10px; right: 10px; bottom: 10px; padding: 10px 12px; border-radius: 14px; background: #fff; box-shadow: 0 4px 12px rgb(0 0 0 / .18); font-size: 14px; line-height: 1.3; }
+  .mini .card b { display: block; font-size: 16px; }
+  .mini .card small { color: #188038; }
+  .tag { position: absolute; padding: 10px 16px; border-radius: 14px; background: #fff; box-shadow: 0 6px 18px rgb(40 20 0 / .2); font: 700 18px/1.2 Roboto; color: #1d2433; }
+  .tag small { display: block; font-weight: 400; font-size: 14px; color: #5b6475; }
+  .journey { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; }
+  .stop { position: relative; padding: 16px 12px; border-radius: 18px; background: #fff; border: 2px solid #e7e1d6; text-align: center; }
+  .stop .n { display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: #c2461f; color: #fff; font-weight: 700; margin-bottom: 8px; }
+  .stop .big { display: grid; place-items: center; height: 64px; color: #c2461f; }
+  .stop b { display: block; font-size: 17px; line-height: 1.25; color: #1d2433; }
+  .stop small { display: block; margin-top: 6px; font-size: 14px; line-height: 1.35; color: #5b6475; }
+  .journey-title { font: 700 24px/1.2 Roboto; color: #1d2433; margin-bottom: 16px; }
+  .stop-n { display: grid; grid-template-columns: 34px 40px 1fr; gap: 10px; align-items: center; padding: 12px; border-radius: 16px; background: #fff; border: 2px solid #e7e1d6; }
+  .stop-n .n { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: #c2461f; color: #fff; font-weight: 700; }
+  .stop-n .ic { color: #c2461f; display: grid; place-items: center; }
+  .stop-n b { display: block; font-size: 18px; line-height: 1.25; color: #1d2433; }
+  .stop-n small { display: block; margin-top: 2px; font-size: 15px; line-height: 1.35; color: #5b6475; }
+</style></head>
+<body>
+
+<section class="shot" id="hub-hero"><div class="hero-art">
+  <svg class="city" viewBox="0 0 760 260">
+    <path d="M0 150 C 150 110, 260 130, 380 118 S 640 90, 760 120 V260 H0Z" fill="#b8c9a6"/>
+    <g fill="#ffffff" stroke="#e6dccd" stroke-width="2">
+      <rect x="20" y="150" width="120" height="110"/><rect x="150" y="165" width="90" height="95"/>
+      <rect x="250" y="120" width="70" height="140"/><rect x="330" y="160" width="130" height="100"/>
+      <rect x="470" y="150" width="90" height="110"/>
+    </g>
+    <g fill="#c2461f"><path d="M14 152 80 122 146 152Z"/><path d="M146 167 195 140 244 167Z"/><path d="M324 162 395 132 466 162Z"/><path d="M464 152 515 126 566 152Z"/></g>
+    <path d="M250 122 285 60 320 122Z" fill="#ffffff" stroke="#e6dccd" stroke-width="2"/>
+    <rect x="272" y="84" width="26" height="26" rx="13" fill="#e9e0d0"/>
+    <rect x="279" y="150" width="12" height="20" rx="6" fill="#c9b99f"/>
+    <g fill="#8a6a4f"><rect x="50" y="200" width="22" height="34" rx="11"/><rect x="95" y="200" width="22" height="34" rx="11"/><rect x="175" y="205" width="40" height="55" rx="20"/><rect x="360" y="196" width="22" height="34" rx="11"/><rect x="405" y="196" width="22" height="34" rx="11"/><rect x="495" y="196" width="40" height="64" rx="20"/></g>
+    <g fill="#d9cdb8"><rect x="0" y="252" width="760" height="8"/></g>
+  </svg>
+  <div class="mini"><div class="scr" data-map="9"><span class="pin" style="left:48%;top:46%"></span><span class="pin" data-color="#f29900" style="left:22%;top:30%"></span><span class="pin" data-color="#f29900" style="left:76%;top:62%"></span>
+    <div class="card"><b>Tu negocio</b><span data-stars="5" data-s="13"></span> 4,8 · (23)<br><small>Abierto · Cierra a las 23:00</small></div></div></div>
+  <span class="tag" style="left:40px;top:40px">«restaurante cerca»<small>lo que busca un turista</small></span>
+  <span class="tag" style="left:150px;top:118px">«¿dónde como salteñas?»<small>lo que le pregunta a la IA</small></span>
+</div><span class="badge">Ilustración</span></section>
+
+<section class="shot" id="hub-viaje"><div class="card-narrow">
+  <p class="journey-title">Así llega un cliente nuevo a tu puerta</p>
+  <div class="flow" style="gap:10px">
+    <div class="stop-n"><span class="n">1</span><span class="ic"><i data-i="search" data-s="30"></i></span><span><b>Busca en el celular</b><small>«almuerzo cerca», «hostal en el centro», «dónde arreglar mi celular»</small></span></div>
+    <div class="stop-n"><span class="n">2</span><span class="ic"><i data-i="pin" data-s="30"></i></span><span><b>Ve 3 o 4 opciones en el mapa</b><small>Solo aparecen los negocios registrados</small></span></div>
+    <div class="stop-n"><span class="n">3</span><span class="ic"><i data-i="star" data-s="30"></i></span><span><b>Compara fotos, reseñas y horario</b><small>Elige al que le da más confianza</small></span></div>
+    <div class="stop-n"><span class="n">4</span><span class="ic"><i data-i="chat" data-s="30"></i></span><span><b>Escribe o llama</b><small>Con un toque en WhatsApp o en «Llamar»</small></span></div>
+    <div class="stop-n"><span class="n">5</span><span class="ic"><i data-i="route" data-s="30"></i></span><span><b>Toca «Cómo llegar»</b><small>Y el mapa lo trae a tu puerta</small></span></div>
+  </div>
+</div><span class="badge">Ilustración</span></section>
+
+<script src="kit.js"></script>
+</body></html>

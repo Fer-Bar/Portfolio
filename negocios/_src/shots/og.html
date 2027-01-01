@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><link rel="stylesheet" href="kit.css">
+<style>
+  body { width: 1200px; height: 630px; padding: 0; display: block; background: #fffdf8; overflow: hidden; }
+  .og { position: relative; width: 1200px; height: 630px; padding: 64px 470px 0 72px; }
+  .band { position: absolute; right: 0; top: 0; width: 420px; height: 630px; background: #c2461f; overflow: hidden; }
+  .band svg.bg { position: absolute; inset: 0; opacity: .22; }
+  .art { position: absolute; right: 70px; top: 150px; width: 280px; height: 280px; border-radius: 50%; background: #fffdf8; display: grid; place-items: center; color: #c2461f; box-shadow: 0 18px 40px rgb(80 20 0 / .35); }
+  .art svg { width: 150px; height: 150px; }
+  .kicker { display: inline-block; padding: 8px 18px; border-radius: 99px; background: #fdeee6; color: #9a3412; font: 700 24px/1.2 Roboto; letter-spacing: .04em; text-transform: uppercase; }
+  h1 { margin-top: 28px; font: 700 60px/1.08 Roboto; letter-spacing: -.02em; color: #1d2433; }
+  .site { position: absolute; left: 72px; bottom: 54px; display: flex; align-items: center; gap: 14px; font: 700 28px/1 Roboto; color: #1d2433; }
+  .site svg { width: 46px; height: 46px; color: #c2461f; }
+  .site span { color: #5b6475; font-weight: 400; font-size: 24px; }
+</style></head>
+<body><div class="og">
+  <span class="kicker" id="kicker"></span>
+  <h1 id="title"></h1>
+  <div class="site"><i data-i="pin" data-s="46"></i>Tu negocio en el mapa <span>· Guías para Sucre</span></div>
+  <div class="band"><svg class="bg" viewBox="0 0 420 630"><g stroke="#fff" stroke-width="6" fill="none"><path d="M-10 90 430 40M-10 230 430 200M-10 380 430 330M-10 520 430 500M60 -10 20 640M180 -10 210 640M320 -10 290 640"/></g></svg></div>
+  <div class="art" id="art"></div>
+</div>
+<script>
+  const params = new URLSearchParams(location.search);
+  document.getElementById("title").textContent = params.get("title") ?? "Tu negocio en el mapa";
+  const kicker = params.get("kicker");
+  if (kicker) document.getElementById("kicker").textContent = kicker; else document.getElementById("kicker").remove();
+  const art = { map: "pin", pin: "pin", star: "star", search: "search", sparkle: "sparkle", chat: "chat", burger: "food", check: "check" }[params.get("art")] ?? "pin";
+  document.getElementById("art").innerHTML = `<i data-i="${art}" data-s="150"></i>`;
+</script>
+<script src="kit.js"></script>
+</body></html>

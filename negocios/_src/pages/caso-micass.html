@@ -1,0 +1,61 @@
+<p class="lead">MiCaSS es una hamburguesería del Barrio Holanda, en Sucre, que recibe pedidos por WhatsApp con una carta digital. Revisamos cómo la veían Google, los asistentes de IA y un cliente con mala señal, y la cambiamos. Estas son las capturas reales de antes y después.</p>
+
+<div class="box summary"><h2>En 30 segundos</h2>
+<ul>
+  <li>MiCaSS ya estaba en Google Maps, pero sin reseñas y con la dirección incompleta.</li>
+  <li>Su carta digital se veía vacía para los robots que no ejecutan JavaScript, como los de ChatGPT.</li>
+  <li>Ahora la carta llega armada: Google y la IA leen platos y precios, y abre en menos de un segundo con mala señal.</li>
+  <li>Agregamos un botón y un QR para pedir reseñas a todos los clientes.</li>
+</ul></div>
+
+<h2>1. El punto de partida en Google Maps</h2>
+<x-img src="maps-micass-ficha" alt="Ficha de MiCaSS en Google Maps: Restaurante de comida rápida, dirección 0000 Sucre Bolivia, teléfono y código plus" kind="real" phone>La ficha de MiCaSS en Google Maps.</x-img>
+<p>Lo bueno: el negocio ya aparecía, con su categoría, 33 fotos, teléfono y el botón «Cómo llegar». Lo que faltaba:</p>
+<ul>
+  <li><strong>Ninguna reseña.</strong> En la versión para celular dice «No hay reseñas».</li>
+  <li><strong>Dirección «0000, Sucre»</strong>: un número vacío, que se corrige con la calle o el código plus.</li>
+  <li><strong>Sin sitio web</strong>: el perfil invita a «Añadir sitio web». Es el lugar para poner el enlace de la carta.</li>
+  <li><strong>Teléfonos distintos</strong>: el de Google Maps no es el mismo WhatsApp que recibe los pedidos de la carta. Conviene que coincidan o que el perfil muestre los dos.</li>
+</ul>
+
+<h2>2. Lo que veía un robot</h2>
+<p>La carta de MiCaSS armaba los platos con JavaScript después de cargar la página, y además le pedía a Google que no la mostrara en los resultados («noindex»). Un robot que no ejecuta JavaScript, como los de ChatGPT o Perplexity, solo encontraba el mensaje «Activa JavaScript».</p>
+<x-img src="caso-sin-js" scroll alt="Izquierda: página casi vacía que dice Activa JavaScript. Derecha: la carta de MiCaSS con platos, fotos y precios" kind="real">La misma página, abierta con JavaScript apagado, antes y después.</x-img>
+<p>Ahora el servidor envía la carta ya escrita, con los datos que usan los buscadores: nombre, dirección, teléfono, horario, y cada plato con su precio en bolivianos. La herramienta Lighthouse de Google, que mide la calidad técnica de una página, pasó de <strong>63 a 100</strong> en la categoría SEO.</p>
+
+<h2>3. Qué tan rápido abre con mala señal</h2>
+<x-img src="escritorio-primera-visita" scroll alt="Fotogramas de la primera visita: antes la carta aparece a los 4 segundos, ahora ya se ve a los 0,7 segundos" kind="real">Primera visita en un celular simulado con conexión lenta (600 ms de demora y 400 kbps).</x-img>
+<table>
+  <tr><th>Primera visita, conexión lenta</th><th>Antes</th><th>Ahora</th></tr>
+  <tr><td>La carta aparece en pantalla</td><td>3,4 s</td><td>0,9 s</td></tr>
+  <tr><td>Se puede tocar un plato</td><td>3,5 s</td><td>2,6 s</td></tr>
+</table>
+<p>Un turista que escanea el QR con datos móviles ve la carta casi al instante. Si toca un plato antes de que todo termine de cargar, el plato se abre apenas está listo.</p>
+
+<h2>4. Cómo se ve al compartir el enlace</h2>
+<p>Cuando alguien comparte la carta por WhatsApp o Facebook, ahora aparece una imagen con el título «MiCaSS · Hamburguesas y picaditos en Sucre» y una descripción, en vez de un enlace sin foto.</p>
+<x-img src="escritorio-vista-previa" alt="Imagen para compartir: logo de MiCaSS, Hamburguesas y picaditos en Sucre, Mira la carta y pide por WhatsApp, con una hamburguesa" kind="real">La imagen que muestran WhatsApp y Facebook al compartir el enlace.</x-img>
+
+<h2>5. Pedir reseñas sin incomodar</h2>
+<p>La carta ahora tiene un botón <strong>Dejar una reseña en Google</strong> junto a los datos de contacto, y un recordatorio después de enviar el pedido. Desde el panel, el dueño copia un mensaje listo para WhatsApp e imprime tarjetas con el QR para las mesas y las bolsas de delivery.</p>
+<x-img src="carta-resenas,panel-google" alt="Botón Dejar una reseña en Google en la carta|Panel del dueño con la descripción, el enlace de Google Maps y el de reseñas" kind="real">A la izquierda, lo que ve el cliente; a la derecha, el panel donde el dueño pega sus enlaces de Google.</x-img>
+<x-img src="escritorio-cartel" alt="Cuatro tarjetas para imprimir con el logo de MiCaSS, el texto ¿Qué te pareció? y un código QR" kind="real">Cuatro tarjetas por hoja. El QR abre directamente la ventana para calificar a MiCaSS en Google.</x-img>
+
+<h2>6. Lo que sigue</h2>
+<ul class="checklist" data-key="caso-micass">
+  <li><label><input type="checkbox"><span>Corregir la dirección en el Perfil de Negocio.</span></label></li>
+  <li><label><input type="checkbox"><span>Poner la carta como sitio web y como vínculo del menú.</span></label></li>
+  <li><label><input type="checkbox"><span>Dejar un solo teléfono, o los dos, iguales en todas partes.</span></label></li>
+  <li><label><input type="checkbox"><span>Pedir la reseña a cada cliente durante un mes.</span></label></li>
+  <li><label><input type="checkbox"><span>Registrar MiCaSS en Bing Lugares, Apple Business y Tripadvisor.</span></label></li>
+  <li><label><input type="checkbox"><span>En 30 días, comparar las visitas del perfil y preguntar a las IA por «hamburguesas en Sucre».</span></label></li>
+</ul>
+
+<h2>Lo que sirve para cualquier negocio</h2>
+<ol>
+  <li>Busca tu negocio en Google Maps como lo haría un cliente y anota lo que falta.</li>
+  <li>Abre tu página o carta con datos móviles: si tarda, pierdes clientes.</li>
+  <li>Revisa que tus platos, productos y precios estén escritos en texto, no solo en fotos.</li>
+  <li>Haz que pedir una reseña sea parte de la atención, con un enlace y un QR.</li>
+</ol>
+<p>Si tienes una página web, pídele a quien la hizo que revise lo mismo. Los detalles técnicos están en la guía de <a href="{{root}}recomendado-por-ia/">IA</a>.</p>
